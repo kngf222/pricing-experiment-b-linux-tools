@@ -6,7 +6,7 @@ const input = raw.trim() ? JSON.parse(raw) : {};
 process.stdout.write(JSON.stringify({
   tool: "say-where-i-ran",
   project: "project-one",
-  version: 1,
+  version: 2,
   hostname: hostname(),
   platform: platform(),
   user: userInfo().username,
