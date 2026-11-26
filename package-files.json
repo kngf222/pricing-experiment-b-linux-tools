@@ -34,14 +34,5 @@
       ],
       "at": "/opt/say-where-i-ran"
     }
-  ],
-  "tool:multiply-two-numbers": [
-    {
-      "package": "multiply-two-numbers",
-      "paths": [
-        "run.mjs"
-      ],
-      "at": "/opt/multiply-two-numbers"
-    }
   ]
 }
